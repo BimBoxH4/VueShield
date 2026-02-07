@@ -1,0 +1,107 @@
+{
+  "extensionName": {
+    "message": "VueShield"
+  },
+  "extensionDescription": {
+    "message": "检测网站是否使用Vue框架并分析路由结构"
+  },
+  "vueRouterAnalysis": {
+    "message": "Vue路由分析"
+  },
+  "vueDetected": {
+    "message": "检测到Vue"
+  },
+  "vueNotDetected": {
+    "message": "未检测到Vue"
+  },
+  "routerDetected": {
+    "message": "检测到路由"
+  },
+  "routerNotDetected": {
+    "message": "未检测到路由"
+  },
+  "guardsCleared": {
+    "message": "已清除守卫"
+  },
+  "routesModified": {
+    "message": "已修改路由"
+  },
+  "basePathDetected": {
+    "message": "检测到基础路径"
+  },
+  "basePathUrls": {
+    "message": "基础路径URL"
+  },
+  "standardUrls": {
+    "message": "标准URL"
+  },
+  "completeUrlList": {
+    "message": "完整URL列表"
+  },
+  "copyAllPaths": {
+    "message": "复制所有路径"
+  },
+  "copyAllUrls": {
+    "message": "复制所有URL"
+  },
+  "copy": {
+    "message": "复制"
+  },
+  "open": {
+    "message": "打开"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "saveResults": {
+    "message": "保存结果"
+  },
+  "copied": {
+    "message": "已复制！"
+  },
+  "saved": {
+    "message": "已保存！"
+  },
+  "noVueDetected": {
+    "message": "此页面未检测到Vue框架"
+  },
+  "detecting": {
+    "message": "检测中..."
+  },
+  "theme": {
+    "message": "主题"
+  },
+  "language": {
+    "message": "语言"
+  },
+  "light": {
+    "message": "浅色"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "blue": {
+    "message": "蓝色"
+  },
+  "purple": {
+    "message": "紫色"
+  },
+  "english": {
+    "message": "English"
+  },
+  "chinese": {
+    "message": "中文"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "vueVersion": {
+    "message": "Vue版本"
+  },
+  "routerVersion": {
+    "message": "路由版本"
+  },
+  "totalRoutes": {
+    "message": "路由总数"
+  }
+}

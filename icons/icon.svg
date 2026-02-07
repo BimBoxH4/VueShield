@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0e7ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="128" cy="128" r="120" fill="url(#bgGrad)"/>
+
+  <!-- Shield shape -->
+  <path d="M 128 50 L 180 70 L 180 130 Q 180 170 128 200 Q 76 170 76 130 L 76 70 Z"
+        fill="url(#shieldGrad)" stroke="#4c51bf" stroke-width="3"/>
+
+  <!-- V letter in the center -->
+  <path d="M 105 95 L 128 145 L 151 95"
+        fill="none" stroke="#667eea" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Lock symbol -->
+  <rect x="118" y="155" width="20" height="25" rx="2" fill="#4c51bf"/>
+  <path d="M 123 155 L 123 145 Q 123 140 128 140 Q 133 140 133 145 L 133 155"
+        fill="none" stroke="#4c51bf" stroke-width="3" stroke-linecap="round"/>
+</svg>

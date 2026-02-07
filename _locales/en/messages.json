@@ -1,0 +1,107 @@
+{
+  "extensionName": {
+    "message": "VueShield"
+  },
+  "extensionDescription": {
+    "message": "Detect Vue framework and analyze router structure for security testing"
+  },
+  "vueRouterAnalysis": {
+    "message": "Vue Router Analysis"
+  },
+  "vueDetected": {
+    "message": "Vue Detected"
+  },
+  "vueNotDetected": {
+    "message": "Vue Not Detected"
+  },
+  "routerDetected": {
+    "message": "Router Detected"
+  },
+  "routerNotDetected": {
+    "message": "Router Not Detected"
+  },
+  "guardsCleared": {
+    "message": "Guards Cleared"
+  },
+  "routesModified": {
+    "message": "Routes Modified"
+  },
+  "basePathDetected": {
+    "message": "Base Path Detected"
+  },
+  "basePathUrls": {
+    "message": "Base Path URLs"
+  },
+  "standardUrls": {
+    "message": "Standard URLs"
+  },
+  "completeUrlList": {
+    "message": "Complete URL List"
+  },
+  "copyAllPaths": {
+    "message": "Copy All Paths"
+  },
+  "copyAllUrls": {
+    "message": "Copy All URLs"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "open": {
+    "message": "Open"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "saveResults": {
+    "message": "Save Results"
+  },
+  "copied": {
+    "message": "Copied!"
+  },
+  "saved": {
+    "message": "Saved!"
+  },
+  "noVueDetected": {
+    "message": "No Vue framework detected on this page"
+  },
+  "detecting": {
+    "message": "Detecting..."
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "light": {
+    "message": "Light"
+  },
+  "dark": {
+    "message": "Dark"
+  },
+  "blue": {
+    "message": "Blue"
+  },
+  "purple": {
+    "message": "Purple"
+  },
+  "english": {
+    "message": "English"
+  },
+  "chinese": {
+    "message": "中文"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "vueVersion": {
+    "message": "Vue Version"
+  },
+  "routerVersion": {
+    "message": "Router Version"
+  },
+  "totalRoutes": {
+    "message": "Total Routes"
+  }
+}
